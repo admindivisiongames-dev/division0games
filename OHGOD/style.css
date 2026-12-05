@@ -146,3 +146,93 @@ header{
     color: rgb(210, 218, 218);
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
+
+/* Footer */
+.website-footer{
+    width: 100%;
+    margin-top: 35px;
+    padding: 28px 24px 16px;
+    box-sizing: border-box;
+    background-color: rgb(25, 26, 31);
+    border-top: 1px solid rgb(48, 50, 58);
+    border-radius: 18px 18px 0 0;
+}
+.footer-main{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 35px;
+    padding-bottom: 25px;
+}
+.footer-brand{
+    max-width: 300px;
+}
+.footer-logo{
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+}
+.footer-brand p{
+    color: rgb(170, 174, 184);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+.footer-links{
+    display: flex;
+    gap: 65px;
+}
+.footer-link-group{
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+.footer-link-group h3{
+    color: white;
+    margin: 2px 0 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.footer-link-group a{
+    color: rgb(170, 174, 184);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    text-decoration: none;
+}
+.footer-link-group a:hover{
+    color: white;
+}
+.footer-bottom{
+    padding-top: 15px;
+    border-top: 1px solid rgb(48, 50, 58);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+.footer-bottom p{
+    margin: 0;
+    color: rgb(135, 140, 151);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+@media screen and (max-width: 600px){
+    .website-footer{
+        padding: 23px 17px 15px;
+    }
+    .footer-main{
+        flex-direction: column;
+        gap: 25px;
+    }
+    .footer-links{
+        width: 100%;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .footer-bottom{
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
