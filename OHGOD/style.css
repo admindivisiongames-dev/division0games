@@ -1,5 +1,12 @@
+:root{
+    --page-bg: rgb(19, 21, 24);
+    --surface: rgb(25, 26, 31);
+    --accent: #8B5CF6;
+    --accent-hover: #7C3AED;
+    --accent-soft: rgba(139, 92, 246, 0.14);
+}
 body{
-    background-color: rgb(19, 21, 24);
+    background-color: var(--page-bg);
     margin: 0;
     display: flex;
     justify-content: center;
@@ -26,7 +33,7 @@ body{
     padding: 0 18px;
     box-sizing: border-box;
     border-radius: 18px;
-    background-color: rgb(25, 26, 31);
+    background-color: var(--surface);
     border: 1px solid rgb(48, 50, 58);
     display: flex;
     align-items: center;
@@ -55,7 +62,7 @@ body{
     overflow: hidden;
 }
 .header-search:focus-within{
-    border-color: rgb(120, 125, 140);
+    border-color: var(--accent);
 }
 .header-search input{
     width: 100%;
@@ -127,20 +134,20 @@ body{
     text-decoration: none;
 }
 .header-login:hover{
-    color: white;
+    color: var(--accent);
 }
 .header-join{
     padding: 11px 17px;
     border-radius: 11px;
-    background-color: white;
-    color: rgb(25, 26, 31);
+    background-color: var(--accent);
+    color: white;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
     font-weight: 700;
     text-decoration: none;
 }
 .header-join:hover{
-    background-color: rgb(225, 228, 235);
+    background-color: var(--accent-hover);
 }
 .menu-toggle{
     background-color: rgb(39, 41, 48);
@@ -170,7 +177,7 @@ body{
     text-decoration: none;
 }
 .header-nav a:hover{
-    background-color: rgb(43, 45, 53);
+    background-color: var(--accent-soft);
     color: white;
 }
 .header.nav-open .header-nav{
@@ -245,7 +252,8 @@ body{
 }
 .homepage-about-section{
     width: 80%;
-    background-color: rgb(25, 26, 31);
+    background-color: var(--surface);
+    border-top: 2px solid var(--accent);
     border-radius: 20px;
     padding-left: 12px;
 }
