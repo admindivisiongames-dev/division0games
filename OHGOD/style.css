@@ -1,0 +1,148 @@
+body{
+    background-color: rgb(19, 21, 24);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+.wrap{
+    width: 96%; 
+}
+/* Header */
+.header-center{
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+header{
+    width: 350px;
+    height: 70%;
+    border-radius: 20px;
+    background-color: rgb(25, 26, 31);
+    border-bottom: 1px solid grey;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+
+}
+.logo{
+    padding-left: 12px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+.header-other-svgs{
+   margin: 12px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header-svgs{
+    width: 40px;
+    margin: 3px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 100%;
+
+    cursor: pointer;
+}
+.search svg{
+    width: 22px;
+    height: 22px;
+}
+.profile svg{
+    
+}
+.menu svg{
+    fill: white;
+    width: 30px;
+    height: 30px;
+}
+/* HomePage */
+.homepage-catig-games{
+    width: 100%;
+    height: 100vh;
+}
+
+/*  */
+.game-catig{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px;
+}
+.game-catig p{
+    color: white;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 27px;
+}
+.display-catig-games{
+    width: 100%;
+    height: 160px;
+    display: flex;
+    align-items: center;
+}
+
+.game-card{
+    width: 200px;
+    height: 80%;
+    background-color: pink;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+}
+.game-card img{
+    width: 100%;
+}
+.game-name{
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    visibility: hidden;
+}
+/* When card is hovered bring a nice dark color or shadow at the bottom so text can be visible */
+.game-card:hover .game-name{
+    visibility: visible;
+}
+
+/* Hero min explore */
+.hero-minimum-explore{
+    width: 100%;
+    height: 100vh;
+}
+.wrap2{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.homepage-about-section{
+    width: 80%;
+        background-color: rgb(25, 26, 31);
+    border-radius: 20px;
+    padding-left: 12px;
+}
+.homepage-about-section h2{
+    color: rgb(255, 255, 255);
+    font-family: cursive;
+
+}
+.homepage-about-section p{
+    max-width: 80%;
+    font-size: 18px;
+    color: rgb(210, 218, 218);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
