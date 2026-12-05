@@ -35,6 +35,7 @@ body{
     border-radius: 18px;
     background-color: var(--surface);
     border: 1px solid rgb(48, 50, 58);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -139,15 +140,15 @@ body{
 .header-join{
     padding: 11px 17px;
     border-radius: 11px;
-    background-color: var(--accent);
-    color: white;
+    background-color: white;
+    color: rgb(25, 26, 31);
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
     font-weight: 700;
     text-decoration: none;
 }
 .header-join:hover{
-    background-color: var(--accent-hover);
+    background-color: rgb(225, 228, 235);
 }
 .menu-toggle{
     background-color: rgb(39, 41, 48);
@@ -220,6 +221,7 @@ body{
     background-color: pink;
     border-radius: 20px;
     overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.24);
     cursor: pointer;
 }
 .game-card img{
@@ -237,6 +239,9 @@ body{
 .game-card:hover .game-name{
     visibility: visible;
 }
+.game-card:hover{
+    box-shadow: 0 10px 26px rgba(139, 92, 246, 0.18);
+}
 
 /* Hero min explore */
 .hero-minimum-explore{
@@ -253,7 +258,6 @@ body{
 .homepage-about-section{
     width: 80%;
     background-color: var(--surface);
-    border-top: 2px solid var(--accent);
     border-radius: 20px;
     padding-left: 12px;
 }
