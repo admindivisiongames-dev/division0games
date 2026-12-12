@@ -16,31 +16,65 @@
                 <!-- This is where you would put my
                 Panic Key, Login, Join, and Account profile if user is already logged In, and the menu that lines
                 -->
-                 <div class="header-svgs search-svg">
-                    <svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24" fill="none">
-<path d="M16.6725 16.6412L21 21M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-                 </div>
+                 <button class="header-svgs search-svg" type="button" aria-label="Open search" aria-controls="search-overlay" aria-expanded="false">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M16.6725 16.6412L21 21M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                 </button>
                 <div class="header-svgs panic-key">🫨</div>
                 <a href="profile.html" class="header-svgs profile">
                     <svg xmlns="http://www.w3.org/2000/svg" fill="white" width="800px" height="800px" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
                 </a>
 
-               <a href="">
-                 <div class="header-svgs menu">
-                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; "><path d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Z"></path></svg>
-                </div>
-               </a>
+               <button class="header-svgs menu" type="button" aria-label="Open menu" aria-controls="menu-overlay" aria-expanded="false">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">
+                        <path d="M3 6h18M3 12h18M3 18h18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+               </button>
 
 
             </div>
          </header>
 
          <!-- Menu flow -->
-          <div class="menu-overlay">
-            <div class="menu-overlay-cancel-container">
-                <div class="menu-overlay-cancel">X</div>
-            </div>
+          <div class="menu-overlay" id="menu-overlay" aria-hidden="true">
+            <div class="menu-overlay-backdrop" data-close-menu></div>
+            <aside class="menu-panel" aria-label="Division menu">
+                <div class="menu-overlay-cancel-container">
+                    <span class="menu-label">MENU</span>
+                    <button class="menu-overlay-cancel" type="button" aria-label="Close menu" data-close-menu>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                </div>
+                <nav class="menu-links">
+                    <a href="index.html">Explore games</a>
+                    <a href="leaderboard.html">Leaderboard</a>
+                    <a href="profile.html">My profile</a>
+                    <a href="settings.html">Settings</a>
+                    <a href="login.html">Log in</a>
+                    <a href="signup.html" class="menu-join-link">Create account</a>
+                </nav>
+                <div class="menu-bottom"><span>Find your next game.</span><span class="menu-xp">XP: 2,302</span></div>
+            </aside>
+          </div>
+
+          <div class="search-overlay" id="search-overlay" aria-hidden="true">
+            <div class="search-backdrop" data-close-search></div>
+            <section class="search-panel" role="dialog" aria-modal="true" aria-label="Search games">
+                <div class="search-panel-top">
+                    <label for="division-search">Search games</label>
+                    <button type="button" class="search-close" aria-label="Close search" data-close-search>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                    </button>
+                </div>
+                <div class="search-input-wrap">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                    <input id="division-search" type="search" placeholder="What do you want to play?" autocomplete="off">
+                    <kbd>ESC</kbd>
+                </div>
+                <p class="search-hint">Search by game title.</p>
+                <div class="search-results" id="search-results" aria-live="polite"><span>Start typing to find a game.</span></div>
+            </section>
           </div>
 
           <!-- Xp shows like this on huge, screens. but on mobile or small screens,
@@ -79,7 +113,7 @@
     </div>
 
         <!--Action games -->
-    <div class="game-catig action-games">
+    <div class="game-catig action-games" id="action-games">
         <div class="catig-title-container">
             <p class="catig-title">Action Games</p>
             <p class="see-more"> See more</p>
@@ -90,7 +124,7 @@
     </div>
 
         <!--Driving games -->
-    <div class="game-catig driving-games">
+    <div class="game-catig driving-games" id="driving-games">
          <div class="catig-title-container">
         <p class="catig-title" >Driving Games</p>
         <p class="see-more"> See more</p>
@@ -107,7 +141,7 @@
      <!-- I would give you img to know how to position game cards. Let me know so i send you the img before creating it  -->
    </div>
 
-<section class="about-division">
+<section class="about-division" id="about-division">
     <div class="logo-about"><img src="./assets/images/division-logo.png" alt=""></div>
 
    
@@ -208,19 +242,46 @@
     <button class="random-select-game">Random Choose</button>
 </div>
 
-    <footer>
-    <div class="wrap-3-footer">
-            <div class="footer-logo">Division</div>
-        <p class="motto-footer">A place to discover and play browser games. Find something you like, jump in, and play.</p>
-        <div class="footer-division-socialM-links">
-          <div class="footer-division-socialM-links-container"><a href=""></a></div>
-          <div class="footer-division-socialM-links-container"><a href=""></a></div>
-          <div class="footer-division-socialM-links-container"><a href=""></a></div>
+    <footer class="division-footer">
+        <div class="wrap-3-footer">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a class="footer-logo" href="index.html">Division</a>
+                    <p class="motto-footer">A place to discover and play browser games. Find something you like, jump in, and play.</p>
+                    <div class="footer-division-socialM-links">
+                        <a class="footer-division-socialM-links-container" href="https://www.tiktok.com/@divisiongames2" target="_blank" rel="noopener noreferrer" aria-label="Division on TikTok">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 7.1a6.9 6.9 0 0 1-4.2-1.4v9.1a6.1 6.1 0 1 1-5.3-6.1v3.2a2.9 2.9 0 1 0 2.1 2.8V2.5h3.2c.2 2.2 1.7 4 4.2 4.3v.3Z" fill="currentColor"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Explore</h3>
+                    <a href="index.html">All games</a>
+                    <a href="index.html#action-games">Action games</a>
+                    <a href="index.html#driving-games">Driving games</a>
+                    <a href="leaderboard.html">Leaderboard</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Your account</h3>
+                    <a href="profile.html">Profile</a>
+                    <a href="settings.html">Settings</a>
+                    <a href="login.html">Log in</a>
+                    <a href="signup.html">Create account</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Division</h3>
+                    <a href="#about-division">About us</a>
+                    <a href="gabbi.html">About the creator</a>
+                    <a href="admin.html">Division Studio</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Division. All rights reserved.</span>
+                <a href="index.html">Back to top ↑</a>
+            </div>
         </div>
-    </div>
-
-
     </footer>
    </div>
+<script src="assets/js/site.js"></script>
 </body>
 </html>
