@@ -3,73 +3,137 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Player Profile - DivisionGames</title>
+    <title>Player Profile - Division</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <link rel="stylesheet" href="assets/css/profile.css">
 </head>
 <body>
     <div class="wrap">
-            <div class="header-center">
-         <header class="header">
+        <div class="header-center">
+            <header class="header">
 
-            <a class="logo" href="index.html">Division</a>
-            <div class="header-other-svgs">
-                <!-- This is where you would put my
-                Panic Key, Login, Join, and Account profile if user is already logged In, and the menu that lines
-                -->
-                 <div class="header-svgs search-svg">
-                    <svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 24 24" fill="none">
-<path d="M16.6725 16.6412L21 21M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-                 </div>
-                <div class="header-svgs panic-key">🫨</div>
-                <div class="header-svgs profile">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="white" width="800px" height="800px" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/></svg>
+                <a class="logo" href="index.html">Division</a>
+                <div class="header-other-svgs">
+                    <!-- This is where you would put my
+                    Panic Key, Login, Join, and Account profile if user is already logged In, and the menu that lines
+                    -->
+                    <div class="header-svgs search-svg">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+                            <path d="M16.6725 16.6412L21 21M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="header-svgs panic-key">🫨</div>
+                    <a href="profile.html" class="header-svgs profile">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+                        </svg>
+                    </a>
+
+                    <a href="">
+                        <div class="header-svgs menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit;">
+                                <path d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 100-2Z"></path>
+                            </svg>
+                        </div>
+                    </a>
                 </div>
+            </header>
 
-               <a href="">
-                 <div class="header-svgs menu">
-                    <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit; "><path d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Z"></path></svg>
+            <!-- Menu flow -->
+            <div class="menu-overlay">
+                <div class="menu-overlay-cancel-container">
+                    <div class="menu-overlay-cancel">X</div>
                 </div>
-               </a>
-
-
-            </div>
-         </header>
-
-         <!-- Menu flow -->
-          <div class="menu-overlay">
-            <div class="menu-overlay-cancel-container">
-                <div class="menu-overlay-cancel">X</div>
-            </div>
-          </div>
-    </div>
-
-    <main class="profile-page">
-    <div class="profile-title">Profile</div>
-    <div class="profile-banner-pic-container">
-        <div class="banner-container">
-            <!-- Users choose their own banner but am puting an img in css so you see how ui would be lik -->
-           
-        </div>
-        <div class="profile-container">
-            <div class="profile-img-container">
-            <div class="profile-img" role="img" aria-label="Profile picture"></div>
-            <p>KingVon_Riche</p><span class="profile-tag">Division player</span>
             </div>
         </div>
-    </div>
 
-    <section class="profile-details">
-        <div class="profile-stat"><strong>0</strong><span>Games played</span></div>
-        <div class="profile-stat"><strong>0</strong><span>Followers</span></div>
-        <div class="profile-stat"><strong>0</strong><span>Following</span></div>
-    </section>
-    <section class="profile-empty">
-        <h2>Player activity</h2>
-        <p>Games and achievements will appear here as this player explores Division.</p>
-    </section>
-    </main>
+        <main class="profile-page">
+            <div class="profile-title">Player Profile</div>
+
+            <!-- Profile banner and profile picture -->
+            <section class="profile-banner-pic-container">
+                <div class="banner-container">
+                    <!-- Users choose their own banner from their profile settings -->
+                </div>
+
+                <div class="profile-container">
+                    <div class="profile-img-container">
+                        <div class="profile-img">K</div>
+                        <p>KingVon_Riche</p>
+                        <span class="profile-tag">Division player</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Player information -->
+            <section class="profile-info">
+                <div class="profile-bio">
+                    <h2>About</h2>
+                    <p>This player hasn't added a bio yet.</p>
+                </div>
+
+                <div class="profile-xp">
+                    <span>Total XP</span>
+                    <strong>2,302</strong>
+                </div>
+            </section>
+
+            <!-- Player stats -->
+            <section class="profile-details">
+                <div class="profile-stat">
+                    <strong>0</strong>
+                    <span>Games played</span>
+                </div>
+                <div class="profile-stat">
+                    <strong>0</strong>
+                    <span>Followers</span>
+                </div>
+                <div class="profile-stat">
+                    <strong>0</strong>
+                    <span>Following</span>
+                </div>
+            </section>
+
+            <!-- Recently played games -->
+            <section class="profile-section">
+                <div class="profile-section-title">
+                    <h2>Recently Played</h2>
+                    <span>Last games played by this user</span>
+                </div>
+
+                <div class="profile-empty">
+                    <p>No games played yet.</p>
+                </div>
+            </section>
+
+            <!-- Favourite games -->
+            <section class="profile-section">
+                <div class="profile-section-title">
+                    <h2>Favourite Games</h2>
+                    <span>Games this player has saved</span>
+                </div>
+
+                <div class="profile-empty">
+                    <p>No favourite games yet.</p>
+                </div>
+            </section>
+
+            <!-- Achievements -->
+            <section class="profile-section">
+                <div class="profile-section-title">
+                    <h2>Achievements</h2>
+                    <span>Milestones earned on Division</span>
+                </div>
+
+                <div class="profile-empty">
+                    <p>No achievements unlocked yet.</p>
+                </div>
+            </section>
+
+            <div class="profile-back-home">
+                <a href="index.html">Back to Explore</a>
+            </div>
+        </main>
     </div>
 </body>
 </html>
