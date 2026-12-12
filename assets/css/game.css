@@ -288,3 +288,67 @@
         font-size: 20px;
     }
 }
+
+
+/* Small UI refinements */
+.game-page-title {
+    font-size: 14px;
+}
+
+.game-page-title a:hover {
+    color: var(--text);
+}
+
+.game-screen {
+    border: 1px solid rgba(255,255,255,.07);
+    box-shadow: 0 14px 35px rgba(0,0,0,.18);
+}
+
+.game-not-connected img {
+    box-shadow: 0 8px 25px rgba(0,0,0,.35);
+}
+
+.game-player-bottom {
+    border-bottom: 1px solid rgba(255,255,255,.07);
+}
+
+.game-fullscreen {
+    transition: .25s ease;
+}
+
+.game-fullscreen:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255,255,255,.18);
+}
+
+.game-about,
+.game-details,
+.similar-games-display {
+    transition: border-color .25s ease;
+}
+
+.game-about:hover,
+.game-details:hover,
+.similar-games-display:hover {
+    border-color: rgba(255,255,255,.13);
+}
+
+.game-about p {
+    max-width: 760px;
+}
+
+@media (max-width: 700px) {
+    .game-player-bottom {
+        min-height: 68px;
+    }
+
+    .game-fullscreen {
+        padding: 0 12px;
+        font-size: 13px;
+    }
+
+    .game-about,
+    .game-details {
+        padding: 17px;
+    }
+}
