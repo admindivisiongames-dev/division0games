@@ -365,3 +365,36 @@ header{
     .footer-division-socialM-links-container:hover{
         transform: translateY(-10px);
     }
+
+/* Responsive layout and shared page polish */
+* { box-sizing: border-box; }
+body { color: var(--text); font-family: Arial, Helvetica, sans-serif; }
+.logo { text-decoration: none; }
+.header { max-width: 100%; }
+.header-svgs svg { width: 22px; height: 22px; }
+.profile svg { width: 24px; height: 24px; }
+.game-card { position: relative; flex: 0 0 200px; background: var(--glassColor); }
+.game-card img { height: 100%; object-fit: cover; display: block; }
+.game-card::after {
+  content: ""; position: absolute; inset: 45% 0 0;
+  background: linear-gradient(transparent, rgba(0,0,0,.78));
+  opacity: 0; transition: opacity .25s ease;
+}
+.game-card:hover::after { opacity: 1; }
+.game-name { z-index: 1; }
+.display-catig-games { gap: 12px; overflow-x: auto; scrollbar-width: thin; }
+.homepage-catig-games { height: auto; min-height: 0; }
+.hero-minimum-explore { height: auto; min-height: 0; }
+@media (max-width: 700px) {
+  .wrap { width: 94%; }
+  .header-center { height: 70px; }
+  header { width: min(100%, 420px); }
+  .xp-count { display: none; }
+  .game-catig .catig-title { font-size: 22px; }
+  .display-catig-games { height: 145px; }
+  .game-card { flex-basis: 170px; }
+  .about-division { width: 100%; padding: 20px 15px; margin: 38px auto; }
+  .about-question h3 { font-size: 21px; }
+  .about-question p { font-size: 15px; }
+  .motto-footer { width: min(100%, 400px); line-height: 1.6; }
+}
