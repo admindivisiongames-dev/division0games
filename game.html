@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pako Highway - Division</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/game.css">
+</head>
+<body>
+    <div class="wrap">
+        <div class="header-center">
+            <header class="header">
+
+                <a class="logo" href="index.html">Division</a>
+                <div class="header-other-svgs">
+                    <!-- This is where you would put my
+                    Panic Key, Login, Join, and Account profile if user is already logged In, and the menu that lines
+                    -->
+                    <div class="header-svgs search-svg">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+                            <path d="M16.6725 16.6412L21 21M19 11C19 15.4183 15.4183 19 11 19C6.58172 19 3 15.4183 3 11C3 6.58172 6.58172 3 11 3C15.4183 3 19 6.58172 19 11Z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="header-svgs panic-key">🫨</div>
+                    <a href="profile.html" class="header-svgs profile">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="white" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"/>
+                        </svg>
+                    </a>
+
+                    <a href="">
+                        <div class="header-svgs menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 0 24 24" width="24" focusable="false" aria-hidden="true" style="pointer-events: none; display: inherit;">
+                                <path d="M20 5H4a1 1 0 000 2h16a1 1 0 100-2Zm0 6H4a1 1 0 000 2h16a1 1 0 000-2Zm0 6H4a1 1 0 100 2h16a1 1 0 000-2Z"></path>
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </header>
+
+            <!-- Menu flow -->
+            <div class="menu-overlay">
+                <div class="menu-overlay-cancel-container">
+                    <div class="menu-overlay-cancel">X</div>
+                </div>
+            </div>
+
+            <!-- XP shows like this on huge screens -->
+            <div class="xp-count"><p>XP: 2302</p></div>
+        </div>
+
+        <main class="game-page">
+
+            <!-- Game title -->
+            <div class="game-page-title">
+                <a href="index.html">Explore</a>
+                <span>/</span>
+                <p>Pako Highway</p>
+            </div>
+
+            <!-- Game player -->
+            <section class="game-player-section">
+                <div class="game-screen" id="game-screen">
+                    <!-- The real game iframe will be placed here when the game is connected -->
+                    <div class="game-not-connected">
+                        <img src="./assets/images/Pako Highway.webp" alt="Pako Highway game cover">
+                        <div class="game-not-connected-text">
+                            <h2>Pako Highway</h2>
+                            <p>The game has not been connected yet.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="game-player-bottom">
+                    <div class="game-player-name">
+                        <h1>Pako Highway</h1>
+                        <span>Driving</span>
+                    </div>
+
+                    <button class="game-fullscreen" id="game-fullscreen" type="button">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+                            <path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        Fullscreen
+                    </button>
+                </div>
+            </section>
+
+            <!-- Game information -->
+            <section class="game-information">
+                <div class="game-about">
+                    <h2>About this game</h2>
+                    <p>
+                        Pako Highway is a driving game where you take to the road,
+                        avoid traffic and try to keep your run going for as long as possible.
+                    </p>
+                </div>
+
+                <div class="game-details">
+                    <div class="game-detail">
+                        <span>Category</span>
+                        <strong>Driving</strong>
+                    </div>
+                    <div class="game-detail">
+                        <span>Platform</span>
+                        <strong>Browser</strong>
+                    </div>
+                    <div class="game-detail">
+                        <span>Developer</span>
+                        <strong>Tree Men Games</strong>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Similar games will be added here -->
+            <section class="similar-games">
+                <div class="similar-games-title">
+                    <h2>Similar Games</h2>
+                </div>
+
+                <div class="similar-games-display">
+                    <p>More driving games will appear here.</p>
+                </div>
+            </section>
+
+            <div class="game-back-home">
+                <a href="index.html">Back to Explore</a>
+            </div>
+
+        </main>
+    </div>
+
+    <script src="assets/js/game.js"></script>
+</body>
+</html>
