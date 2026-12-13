@@ -100,3 +100,10 @@ document.addEventListener("keydown", function (event) {
         if (searchInput) searchInput.focus();
     }
 });
+
+
+// Keep catalogue sections out of the way until games are added.
+document.querySelectorAll(".game-catig").forEach(function (section) {
+    const cards = section.querySelectorAll(".game-card");
+    if (cards.length === 0) section.hidden = true;
+});
