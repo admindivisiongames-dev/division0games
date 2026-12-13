@@ -670,3 +670,206 @@ body { background: #090a0c; color: #f4f5f7; }
     .footer-brand { grid-column: 1 / -1; }
     .division-footer { padding-top: 25px; }
 }
+
+
+/* Homepage layout inspired by the Division visual direction */
+:root {
+    --division-blue: rgb(83, 143, 233);
+}
+html { scroll-behavior: smooth; }
+body {
+    background: #090a0c;
+    color: #f4f5f7;
+}
+.wrap { width: min(96%, 1500px); }
+.header-center {
+    height: 76px;
+    justify-content: flex-start;
+    background: rgba(9,10,12,.94);
+}
+.header {
+    width: 100%;
+    height: 58px;
+    padding: 0 14px;
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 15px;
+    background: #111317;
+    backdrop-filter: none;
+    overflow: visible;
+}
+.logo {
+    gap: 9px;
+    padding: 0;
+    font-size: 24px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+}
+.division-mark {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    color: white;
+    background: var(--division-blue);
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 800;
+}
+.header-other-svgs { gap: 5px; margin: 0; }
+.header-svgs {
+    width: 38px;
+    height: 38px;
+    margin: 0;
+    color: #f4f5f7;
+    border-radius: 9px;
+}
+.search-svg {
+    width: min(34vw, 340px);
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 0 13px;
+    color: rgba(255,255,255,.58);
+    background: #090a0c;
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 24px;
+}
+.search-svg:hover { color: white; border-color: rgba(83,143,233,.55); background: #090a0c; }
+.search-svg svg { flex: 0 0 auto; }
+.search-button-label { font-size: 13px; font-weight: 400; }
+.panic-key { font-size: 22px; border: 0; background: transparent; }
+.profile svg { fill: currentColor; }
+.xp-count {
+    position: absolute;
+    top: 78px;
+    right: 0;
+    width: auto;
+    height: auto;
+    padding: 0 5px;
+    color: var(--division-blue);
+    background: transparent;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+}
+.xp-count p { margin: 0; font-size: 13px; }
+.homepage-catig-games { height: auto; padding-top: 15px; }
+.game-catig { margin: 0 0 28px; }
+.catig-title-container { align-items: center; margin-bottom: 10px; }
+.game-catig .catig-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: -.35px;
+}
+.game-catig .catig-title::before {
+    content: "";
+    display: block;
+    width: 4px;
+    height: 22px;
+    background: var(--division-blue);
+    border-radius: 3px;
+}
+.see-more {
+    margin: 0;
+    color: var(--division-blue);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.display-catig-games {
+    height: 190px;
+    gap: 13px;
+    align-items: stretch;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(83,143,233,.45) transparent;
+}
+.game-card {
+    flex: 0 0 220px;
+    width: 220px;
+    height: 100%;
+    position: relative;
+    background: #15181d;
+    border-radius: 9px;
+    overflow: hidden;
+}
+.hot-games .game-card:first-child {
+    flex-basis: min(42%, 560px);
+}
+.game-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform .35s ease;
+}
+.game-card::after {
+    content: "";
+    position: absolute;
+    inset: 35% 0 0;
+    background: linear-gradient(transparent, rgba(0,0,0,.86));
+    opacity: 1;
+}
+.game-card:hover img { transform: scale(1.045); }
+.game-name {
+    left: 14px;
+    bottom: 12px;
+    z-index: 2;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    visibility: visible;
+}
+.action-games .display-catig-games,
+.driving-games .display-catig-games { height: 150px; }
+.action-games .game-card,
+.driving-games .game-card { flex-basis: 210px; }
+.hero-minimum-explore { display: none; }
+.about-division {
+    margin-top: 55px;
+    background: transparent;
+    border: 0;
+    border-top: 1px solid rgba(255,255,255,.12);
+    border-radius: 0;
+}
+.random-request-game-section { margin-top: 25px; }
+.random-select-game {
+    width: min(360px, 90%);
+    height: 48px;
+    border: 1px solid var(--division-blue);
+    border-radius: 8px;
+    color: var(--division-blue);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+.random-select-game:hover { background: var(--division-blue); }
+@media (max-width: 700px) {
+    .wrap { width: 94%; }
+    .header-center { height: 68px; }
+    .header { height: 54px; padding: 0 8px; }
+    .logo { font-size: 19px; gap: 6px; }
+    .division-mark { width: 29px; height: 29px; font-size: 17px; }
+    .header-other-svgs { gap: 1px; }
+    .header-svgs { width: 32px; height: 34px; }
+    .search-svg { width: 36px; padding: 0; justify-content: center; border: 0; background: transparent; }
+    .search-button-label { display: none; }
+    .panic-key { font-size: 19px; }
+    .xp-count { display: none; }
+    .homepage-catig-games { padding-top: 12px; }
+    .game-catig { margin-bottom: 23px; }
+    .game-catig .catig-title { font-size: 19px; }
+    .game-catig .catig-title::before { height: 18px; }
+    .display-catig-games { height: 150px; gap: 10px; }
+    .game-card { flex-basis: 175px; }
+    .hot-games .game-card:first-child { flex-basis: 78%; }
+    .action-games .display-catig-games, .driving-games .display-catig-games { height: 125px; }
+    .action-games .game-card, .driving-games .game-card { flex-basis: 165px; }
+    .about-division { margin-top: 35px; }
+}
+@media (max-width: 390px) {
+    .profile { display: none; }
+    .header-other-svgs { gap: 0; }
+}
